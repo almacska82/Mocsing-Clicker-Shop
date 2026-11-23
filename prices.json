@@ -13,4 +13,9 @@
   "szerlev1": 1500,
   "szerlev2": 3000,
   "szerlev3": 50000,
+  "fuggony": 3000,
+  "szonyeg": 3000,
+  "szekreny": 3000,
+  "lampa": 3000,
+  "kep": 3000,
 }
